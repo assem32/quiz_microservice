@@ -1,8 +1,8 @@
-## Quiz App
+# Quiz App
 
 A highly scalable, decoupled quiz platform designed to handle quiz generation, storage, and real-time evaluation. Built using a microservices pattern to ensure independent deployability, fault isolation, and seamless maintenance.
 
-# System Architecture & Technologies
+## System Architecture & Technologies
 
 The system is split into specialized, autonomous services to move away from a monolithic bottleneck and ensure clear separation of concerns.
 - Netflix Eureka Server: Act as the dynamic Service Registry. Microservices automatically register their network locations at startup, removing the need for fragile, hardcoded IP addresses.
